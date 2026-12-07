@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+
+  <title>Email Confirmation | Senior Concierge Coast</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 24px;
+      min-height: 100vh;
+      box-sizing: border-box;
+      background: #124734;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .card {
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      padding: 32px;
+      box-sizing: border-box;
+    }
+
+    .brand {
+      color: #D9C18C;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 19px;
+      line-height: 1.6;
+    }
+
+    .button {
+      display: block;
+      background: #D9C18C;
+      color: #124734;
+      padding: 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: bold;
+      margin-top: 25px;
+    }
+
+    .footer {
+      margin-top: 35px;
+      font-size: 14px;
+      color: #D9C18C;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="brand">
+      SENIOR CONCIERGE COAST
+    </div>
+
+    <h1 id="heading">Email Confirmation</h1>
+
+    <p id="message">
+      Please return to the Senior Concierge app
+      and sign in to complete your account setup.
+    </p>
+
+    <a class="button"
+       href="seniorconcierge://">
+      Open Senior Concierge
+    </a>
+
+    <p>
+      Need assistance?
+      <br>
+      support@seniorconciergecoast.com
+    </p>
+
+    <div class="footer">
+      Helping seniors and families live
+      with greater ease.
+    </div>
+  </main>
+
+  <script>
+    const query = new URLSearchParams(
+      window.location.search
+    );
+
+    const fragment = new URLSearchParams(
+      window.location.hash.substring(1)
+    );
+
+    const error =
+      query.has("error") ||
+      fragment.has("error") ||
+      query.has("error_code") ||
+      fragment.has("error_code");
+
+    if (error) {
+      document.getElementById("heading").textContent =
+        "Unable to Confirm Email";
+
+      document.getElementById("message").textContent =
+        "Your link may have expired or already been used. Please try signing in or contact our support team.";
+    }
+
+    window.history.replaceState(
+      null,
+      "",
+      window.location.pathname
+    );
+  </script>
+</body>
+</html>
