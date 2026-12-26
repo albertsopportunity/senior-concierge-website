@@ -398,6 +398,23 @@
     .contact-phone { color: var(--green); font-size: clamp(26px, 5vw, 36px); font-weight: 700; text-decoration: none; }
     .contact .actions { margin: 20px auto; }
     .contact .button { border: 2px solid var(--gold); }
+    .inquiry-form { max-width: 560px; margin: 24px auto; padding: 24px; background: white; border-radius: 12px; text-align: left; border: 1px solid #d8b66a; }
+    .inquiry-form label { display: block; font-weight: 700; margin: 12px 0 5px; }
+    .inquiry-form input:not([type="hidden"]), .inquiry-form select { width: 100%; min-height: 48px; padding: 10px; font: inherit; border: 1px solid #64766a; border-radius: 6px; background: white; color: var(--ink); }
+    .inquiry-form button { width: 100%; font: inherit; font-weight: 700; cursor: pointer; }
+    .inquiry-form :focus-visible { outline: 3px solid #b27f14; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      header { padding: 14px 5%; gap: 10px; }
+      nav { gap: 8px 14px; }
+      .hero { padding: 28px 6% 36px; }
+      .hero h1 { font-size: clamp(29px, 7vw, 36px); }
+      .hero p { font-size: 17px; margin-bottom: 18px; }
+      section, .full-width section { padding: 32px 6%; }
+      #services .services { gap: 14px; margin-top: 22px; }
+      #services .service h3 { padding: 16px 18px 0; }
+      #services .service p { padding: 8px 18px 12px; }
+      .inquiry-form { padding: 16px; }
+    }
   </style>
 </head>
 
@@ -425,143 +442,83 @@
     <div class="hero">
       <div class="eyebrow">Nonmedical senior concierge referrals</div>
 
-      <h1>Caregiver Referral Services in San Diego County and Orange County</h1>
+      <h1>Find Nonmedical Help for Seniors in San Diego and Orange County</h1>
 
       <p>
-        Connect with service providers for companionship, errands,
-        meal preparation and everyday nonmedical assistance
-        designed to support independent seniors.
+        Looking for help for yourself or an aging loved one? Our caregiver referral agency connects families with available providers for grocery shopping, errands, companionship, meal preparation and everyday assistance.
       </p>
 
       <div class="actions">
-        <a class="button" href="tel:+17602305133">Call (760) 230-5133</a>
+        <a class="button" href="#contact">Request a Caregiver Referral</a>
+        <a class="button secondary" href="tel:+17602305133">Call (760) 230-5133</a>
         <a class="button secondary" href="sms:+17602305133">Text Us</a>
-        <a class="button secondary" href="#contact">Contact Us</a>
 
         <a class="button secondary" href="#services">
           Explore Referral Services
         </a>
       </div>
     </div>
-    <!-- APP DOWNLOAD -->
-   <section id="download-app" class="app-download" aria-labelledby="download-heading">
+    <!-- CONTACT US -->
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
 
-  <div class="eyebrow">Now Available on iOS and Android</div>
-
-  <h2 id="download-heading">
-    Senior Concierge at Your Fingertips
-  </h2>
-
-  <p class="intro">
-    Request everyday assistance, manage your bookings
-    and stay connected with Senior Concierge Coast
-    from your iPhone, iPad or Android device.
-  </p>
-
-  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin:30px 0;">
-
-    <!-- APPLE APP STORE -->
-
-    <div style="text-align:center; width:260px;">
-
-      <h3>iPhone &amp; iPad</h3>
-
-      <a class="store-link"
-         href="https://apps.apple.com/app/senior-concierge/id6837568138"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img
-          src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us"
-          alt="Download on the App Store"
-          width="180">
-      </a>
+      <h2 id="contact-heading">
+        Request a Caregiver Referral
+      </h2>
 
       <p>
-        <img
-          src="/apple-app-qr.png"
-          alt="Scan to download Senior Concierge on iPhone"
-          width="160"
-          height="160">
+        Looking for everyday help for yourself or a family member?
+        Call, text or email us with the service you have in mind and your
+        city or ZIP code in San Diego County or Orange County. We'll follow up to discuss availability
+        and next steps.
       </p>
 
-      <p>Scan with your phone camera</p>
+      <p><a class="contact-phone" href="tel:+17602305133">(760) 230-5133</a></p>
+      <div class="actions">
+        <a class="button" href="tel:+17602305133">Call Us</a>
+        <a class="button" href="sms:+17602305133">Text Us</a>
+        <a class="button" href="mailto:support@seniorconciergecoast.com?subject=Senior%20Concierge%20Service%20Inquiry">Email Our Support Team</a>
+      </div>
 
-      <a class="store-text"
-         href="https://apps.apple.com/app/senior-concierge/id6837568138">
-        Download for iPhone and iPad
-      </a>
-
-    </div>
-
-    <!-- GOOGLE PLAY STORE -->
-
-    <div style="text-align:center; width:260px;">
-
-      <h3>Android</h3>
-
-      <a class="store-link"
-         href="https://play.google.com/store/apps/details?id=com.albertsopportunityllc.seniorconcierge"
-         target="_blank"
-         rel="noopener noreferrer">
-
-        <img
-          src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-          alt="Get it on Google Play"
-          width="205">
-      </a>
-
-      <p>
-        <img
-          src="/google-play-qr.png"
-          alt="Scan to download Senior Concierge on Android"
-          width="160"
-          height="160">
+      <p><strong>No app download required.</strong> Contact us to discuss referral availability and applicable fees.</p>
+      <form class="inquiry-form" name="caregiver-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="caregiver-inquiry">
+        <p hidden><label>Leave this blank: <input name="bot-field"></label></p>
+        <label for="inquiry-name">Your name</label>
+        <input id="inquiry-name" name="name" autocomplete="name" required maxlength="100">
+        <label for="inquiry-phone">Phone number</label>
+        <input id="inquiry-phone" name="phone" type="tel" autocomplete="tel" required maxlength="40">
+        <label for="inquiry-email">Email (optional)</label>
+        <input id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="150">
+        <label for="inquiry-city">City or ZIP code</label>
+        <input id="inquiry-city" name="city-or-zip" required maxlength="100">
+        <label for="inquiry-service">What help are you looking for?</label>
+        <select id="inquiry-service" name="service" required>
+          <option value="">Choose a service</option>
+          <option>Errands &amp; grocery shopping</option>
+          <option>Transportation coordination</option>
+          <option>Companionship</option>
+          <option>Appointment scheduling</option>
+          <option>Light household assistance</option>
+          <option>Meal preparation</option>
+          <option>Technology assistance</option>
+          <option>Multiple services / not sure</option>
+        </select>
+        <p class="note">By submitting, you request contact about your referral inquiry. This is not a confirmed booking. Please do not submit medical or other sensitive information.</p>
+        <button class="button" type="submit">Send Referral Inquiry</button>
+      </form>
+      <p class="email">
+        <a href="mailto:support@seniorconciergecoast.com">
+          support@seniorconciergecoast.com
+        </a>
       </p>
 
-      <p>Scan with your phone camera</p>
+      <p class="note">
+        Please don't include medical records or other
+        sensitive personal information in your initial email or text message.
+        Service availability is confirmed individually.
+      </p>
 
-      <a class="store-text"
-         href="https://play.google.com/store/apps/details?id=com.albertsopportunityllc.seniorconcierge">
-        Download for Android
-      </a>
-
-    </div>
-
-  </div>
-
-  <p class="note">
-    Free to download. Referrals are subject to availability and applicable referral fees.
-    Customers arrange provider compensation directly.
-  </p>
-
-</section>
-    <!-- ABOUT US -->
-<div class="full-width">
-  <section id="about" class="about" aria-labelledby="about-heading">
-
-    <h2 id="about-heading">
-      About Senior Concierge Coast
-    </h2>
-
-    <p>
-      Senior Concierge Coast is operated by
-      Alberts Opportunity LLC.
-      We are a referral agency connecting seniors and families with service providers throughout San Diego County and Orange County, subject to provider availability.
-      Our mission is to help older adults enjoy
-      greater independence, connection and peace of mind
-      through thoughtful everyday assistance.
-    </p>
-
-    <p>
-      Our referrals focus on nonmedical everyday assistance.
-      We do not offer nursing, medical treatment, medication reminders,
-      medication administration, bathing, hands-on personal care or emergency services.
-    </p>
-
-  </section>
-</div>
-
+    </section>
     <!-- OUR SERVICES -->
     <section id="services" aria-labelledby="services-heading">
 
@@ -684,94 +641,32 @@
       </div>
     </section>
 
-    <!-- CONTACT US -->
-    <section id="contact" class="contact" aria-labelledby="contact-heading">
+    <!-- ABOUT US -->
+<div class="full-width">
+  <section id="about" class="about" aria-labelledby="about-heading">
 
-      <h2 id="contact-heading">
-        Request a Caregiver Referral
-      </h2>
+    <h2 id="about-heading">
+      About Senior Concierge Coast
+    </h2>
 
-      <p>
-        Looking for everyday help for yourself or a family member?
-        Call, text or email us with the service you have in mind and your
-        city or ZIP code in San Diego County or Orange County. We'll follow up to discuss availability
-        and next steps.
-      </p>
+    <p>
+      Senior Concierge Coast is operated by
+      Alberts Opportunity LLC.
+      We are a referral agency connecting seniors and families with service providers throughout San Diego County and Orange County, subject to provider availability.
+      Our mission is to help older adults enjoy
+      greater independence, connection and peace of mind
+      through thoughtful everyday assistance.
+    </p>
 
-      <p><a class="contact-phone" href="tel:+17602305133">(760) 230-5133</a></p>
-      <div class="actions">
-        <a class="button" href="tel:+17602305133">Call Us</a>
-        <a class="button" href="sms:+17602305133">Text Us</a>
-        <a class="button" href="mailto:support@seniorconciergecoast.com?subject=Senior%20Concierge%20Service%20Inquiry">Email Our Support Team</a>
-      </div>
+    <p>
+      Our referrals focus on nonmedical everyday assistance.
+      We do not offer nursing, medical treatment, medication reminders,
+      medication administration, bathing, hands-on personal care or emergency services.
+    </p>
 
-      <p class="email">
-        <a href="mailto:support@seniorconciergecoast.com">
-          support@seniorconciergecoast.com
-        </a>
-      </p>
+  </section>
+</div>
 
-      <p class="note">
-        Please don't include medical records or other
-        sensitive personal information in your initial email or text message.
-        Service availability is confirmed individually.
-      </p>
-
-    </section>
-    <!-- BLOG SECTION -->
-<section id="blog" aria-labelledby="blog-heading">
-
-  <h2 id="blog-heading">
-    Senior Living Tips & Resources
-  </h2>
-
-  <p class="intro">
-    Helpful tips for seniors and families on
-    independent living, companionship,
-    everyday assistance, and staying connected.
-  </p>
-
-  <div class="services">
-
-    <article class="service">
-<h3>
-  <a href="senior-concierge-independent-living.html">
-    How Senior Concierge Services Support Independent Living
-  </a>
-</h3>      <p>
-        Discover how personalized assistance with
-        errands, appointments, and daily activities
-        can help older adults maintain independence.
-      </p>
-    </article>
-
-    <article class="service">
-<h3>
-  <a href="7-everyday-tasks-seniors-need-help-with.html">
-    7 Everyday Tasks Seniors May Need Help With
-  </a>
-</h3>      <p>
-        From grocery shopping to technology assistance,
-        explore practical ways families can arrange
-        everyday support for loved ones.
-      </p>
-    </article>
-
-    <article class="service">
-<h3>
-  <a href="why-companionship-matters-for-older-adults.html">
-    Why Companionship Matters for Older Adults
-  </a>
-</h3>      <p>
-        Learn how meaningful conversation,
-        social connections, and enjoyable activities
-        can support quality of life.
-      </p>
-    </article>
-
-  </div>
-
-</section>
     <!-- SERVICE AREAS -->
 
 
@@ -940,7 +835,154 @@
 
 </section>
 
-  </main>
+      <!-- APP DOWNLOAD -->
+   <section id="download-app" class="app-download" aria-labelledby="download-heading">
+
+  <div class="eyebrow">Now Available on iOS and Android</div>
+
+  <h2 id="download-heading">
+    Senior Concierge at Your Fingertips
+  </h2>
+
+  <p class="intro">
+    Request everyday assistance, manage your bookings
+    and stay connected with Senior Concierge Coast
+    from your iPhone, iPad or Android device.
+  </p>
+
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin:30px 0;">
+
+    <!-- APPLE APP STORE -->
+
+    <div style="text-align:center; width:260px;">
+
+      <h3>iPhone &amp; iPad</h3>
+
+      <a class="store-link"
+         href="https://apps.apple.com/app/senior-concierge/id6837568138"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <img
+          src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us"
+          alt="Download on the App Store"
+          width="180">
+      </a>
+
+      <p>
+        <img
+          src="/apple-app-qr.png"
+          alt="Scan to download Senior Concierge on iPhone"
+          width="160"
+          height="160">
+      </p>
+
+      <p>Scan with your phone camera</p>
+
+      <a class="store-text"
+         href="https://apps.apple.com/app/senior-concierge/id6837568138">
+        Download for iPhone and iPad
+      </a>
+
+    </div>
+
+    <!-- GOOGLE PLAY STORE -->
+
+    <div style="text-align:center; width:260px;">
+
+      <h3>Android</h3>
+
+      <a class="store-link"
+         href="https://play.google.com/store/apps/details?id=com.albertsopportunityllc.seniorconcierge"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <img
+          src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+          alt="Get it on Google Play"
+          width="205">
+      </a>
+
+      <p>
+        <img
+          src="/google-play-qr.png"
+          alt="Scan to download Senior Concierge on Android"
+          width="160"
+          height="160">
+      </p>
+
+      <p>Scan with your phone camera</p>
+
+      <a class="store-text"
+         href="https://play.google.com/store/apps/details?id=com.albertsopportunityllc.seniorconcierge">
+        Download for Android
+      </a>
+
+    </div>
+
+  </div>
+
+  <p class="note">
+    Free to download. Referrals are subject to availability and applicable referral fees.
+    Customers arrange provider compensation directly.
+  </p>
+
+</section>
+    <!-- BLOG SECTION -->
+<section id="blog" aria-labelledby="blog-heading">
+
+  <h2 id="blog-heading">
+    Senior Living Tips & Resources
+  </h2>
+
+  <p class="intro">
+    Helpful tips for seniors and families on
+    independent living, companionship,
+    everyday assistance, and staying connected.
+  </p>
+
+  <div class="services">
+
+    <article class="service">
+<h3>
+  <a href="senior-concierge-independent-living.html">
+    How Senior Concierge Services Support Independent Living
+  </a>
+</h3>      <p>
+        Discover how personalized assistance with
+        errands, appointments, and daily activities
+        can help older adults maintain independence.
+      </p>
+    </article>
+
+    <article class="service">
+<h3>
+  <a href="7-everyday-tasks-seniors-need-help-with.html">
+    7 Everyday Tasks Seniors May Need Help With
+  </a>
+</h3>      <p>
+        From grocery shopping to technology assistance,
+        explore practical ways families can arrange
+        everyday support for loved ones.
+      </p>
+    </article>
+
+    <article class="service">
+<h3>
+  <a href="why-companionship-matters-for-older-adults.html">
+    Why Companionship Matters for Older Adults
+  </a>
+</h3>      <p>
+        Learn how meaningful conversation,
+        social connections, and enjoyable activities
+        can support quality of life.
+      </p>
+    </article>
+
+  </div>
+
+</section>
+</main>
 
   <!-- FOOTER -->
   <footer>
